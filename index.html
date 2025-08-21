@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inscrição - Protagonismo Juvenil</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- CONTAINER DO FORMULÁRIO -->
+  <div class="form-container" id="form-container">
+    <h1>Inscrição para o PJ</h1>
+    <form id="formulario" autocomplete="off">
+      <input type="text" name="nome" id="nome" placeholder="Nome completo" required />
+
+      <label for="serie">Série:</label>
+      <select name="serie" id="serie" required>
+        <option value="">Selecione a série</option>
+        <option value="8º ano">8º ano</option>
+        <option value="9º ano">9º ano</option>
+        <option value="1ª série">1ª série</option>
+        <option value="2ª série">2ª série</option>
+        <option value="3ª série">3ª série</option>
+      </select>
+
+      <label for="turma" id="turma-label" style="display:none;">Turma:</label>
+      <select name="turma" id="turma" required style="display:none;"></select>
+
+      <label for="curso">Escolha de Clube:</label>
+      <select name="curso" id="curso" required>
+        <option value="">Carregando clubes disponíveis...</option>
+      </select>
+
+      <button type="submit" id="btn-submit">Enviar Inscrição</button>
+    </form>
+    <p id="mensagem"></p>
+  </div>
+
+  <!-- CONTAINER DE CONFIRMAÇÃO -->
+  <div class="form-container" id="confirm-container" style="display:none;">
+    <h1>Inscrição Confirmada ✅</h1>
+    <p id="confirm-text" class="confirm-text"></p>
+    <a href="index.html" class="btn-voltar">Fazer outra inscrição</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
