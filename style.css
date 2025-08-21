@@ -1,0 +1,120 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f1f1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 15px;
+}
+
+.form-container {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="text"],
+select {
+  padding: 10px 12px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s ease;
+  background: #fff;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #28a745;
+  outline: none;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+button, .btn-voltar {
+  display: inline-block;
+  padding: 12px;
+  font-size: 18px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+button:hover, .btn-voltar:hover {
+  background-color: #218838;
+}
+
+#mensagem {
+  margin-top: 14px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.confirm-text {
+  font-size: 18px;
+  text-align: center;
+  margin: 12px 0 22px;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* --------- LOADING NO BOTÃO --------- */
+button.loading {
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+button.loading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 0%;
+  background: #fff;
+  animation: progressBar 2s linear infinite;
+  border-radius: 0 0 7px 7px;
+}
+
+@keyframes progressBar {
+  0% { width: 0%; }
+  50% { width: 60%; }
+  100% { width: 100%; }
+}
